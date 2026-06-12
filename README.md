@@ -1,5 +1,7 @@
 # AI World Pulse
 
+**Live site:** https://ai-world-pulse.vercel.app
+
 An interactive world map of the global AI moment, with three explorable layers:
 
 - **AI Usage** — a heatmap plus country markers showing where AI apps (ChatGPT, Gemini, DeepSeek, local champions) are used most, with estimated monthly users and top apps per country.
