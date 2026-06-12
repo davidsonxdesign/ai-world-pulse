@@ -2,11 +2,14 @@
 
 **Live site:** https://ai-world-pulse.vercel.app
 
-An interactive world map of the global AI moment, with three explorable layers:
+An interactive, Google-Maps-style world map of the global AI moment, with four explorable layers:
 
-- **AI Usage** — a heatmap plus country markers showing where AI apps (ChatGPT, Gemini, DeepSeek, local champions) are used most, with estimated monthly users and top apps per country.
+- **AI Usage** — a heatmap plus country markers showing where AI apps (ChatGPT, Gemini, DeepSeek, local champions) are used most. Clicking a country also lists the experiments people there are building on Claude, Cursor and OpenAI — live ones link to the real site, in-progress ones show the topic, what it can do, who it's for, and a prompt to explore it yourself.
+- **Ideas** — what people everywhere are using AI to ideate on, with each idea showing what it could become ("can be part of") and the existing problem it grew out of.
 - **Learning & Talk** — what each world region is currently learning and talking about in AI, from agent orchestration to vernacular voice models.
-- **Top Designers** — pins for standout designers around the world, with profile cards covering who they are, where they're based, and selected work.
+- **Designers** — pins for standout designers around the world (with real photos where freely licensed ones exist on Wikipedia), covering who they are, where they're based, and selected work.
+
+The UI follows Google Maps conventions: light Voyager basemap, a floating search bar that filters the current layer, Material-style category chips, a results list, and place-style detail cards.
 
 ## Run it
 

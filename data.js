@@ -153,3 +153,156 @@ const DESIGNERS = [
     works: ["Walala Parade, London", "LEGO House collaborations", "Global mural commissions"],
     tags: ["Spatial", "Public art"] }
 ];
+
+// Experiments people are building on Claude, Cursor & OpenAI, by country.
+// Live entries link to real public products; "wip" entries are illustrative community experiments.
+const EXPERIMENTS = {
+  "United States": [
+    { title: "v0 — prompt-to-UI generator", builtOn: "OpenAI", status: "live", link: "https://v0.dev",
+      capability: "Generates production React + Tailwind interfaces from a text prompt.", audience: "Frontend developers & founders prototyping fast" },
+    { title: "Harvey — AI legal associate", builtOn: "OpenAI", status: "live", link: "https://www.harvey.ai",
+      capability: "Drafts, reviews and researches legal documents for law firms.", audience: "Lawyers and in-house legal teams" },
+    { title: "Refactor fleet — multi-agent codebase migration", builtOn: "Cursor", status: "wip",
+      capability: "Coordinates a fleet of coding agents to migrate legacy Java services to TypeScript with tests.", audience: "Platform teams at mid-size companies",
+      prompt: "How would you orchestrate multiple AI coding agents to safely migrate a legacy codebase?" }
+  ],
+  "India": [
+    { title: "Sarvam — voice agents for Indian languages", builtOn: "OpenAI", status: "live", link: "https://www.sarvam.ai",
+      capability: "Voice AI that speaks 10+ Indian languages for customer support and payments.", audience: "Banks, telecoms and government services" },
+    { title: "Kisan Mitra — crop advisory chat", builtOn: "Claude", status: "wip",
+      capability: "WhatsApp bot that gives sowing, irrigation and mandi-price advice from satellite + weather data.", audience: "Smallholder farmers in Hindi belt states",
+      prompt: "Design an AI assistant that helps a 2-acre farmer decide what to sow this season." },
+    { title: "Exam-prep doubt solver with vernacular steps", builtOn: "Cursor", status: "wip",
+      capability: "Solves JEE/NEET problems step-by-step in Hinglish, generates similar practice questions.", audience: "Students in tier-2/3 cities",
+      prompt: "Explain projectile motion the way a Kota coaching teacher would, in Hinglish." }
+  ],
+  "China": [
+    { title: "DeepSeek Chat", builtOn: "OpenAI", status: "live", link: "https://chat.deepseek.com",
+      capability: "Open-weight frontier chat model used by millions of developers worldwide.", audience: "Developers and researchers" },
+    { title: "Super-app mini-program copilots", builtOn: "Claude", status: "wip",
+      capability: "AI shopping and travel concierges embedded inside WeChat-style mini programs.", audience: "Super-app users and merchants",
+      prompt: "What would an AI concierge inside a super-app need to book a full weekend trip?" }
+  ],
+  "United Kingdom": [
+    { title: "Synthesia — AI video studio", builtOn: "OpenAI", status: "live", link: "https://www.synthesia.io",
+      capability: "Turns scripts into presenter-led videos in 140+ languages, no camera needed.", audience: "L&D, marketing and comms teams" },
+    { title: "NHS triage letter explainer", builtOn: "Claude", status: "wip",
+      capability: "Rewrites hospital letters into plain English at a chosen reading age and answers follow-up questions.", audience: "Patients and carers",
+      prompt: "Rewrite a hospital referral letter for a 12-year-old reading level, keeping all medical facts." }
+  ],
+  "Germany": [
+    { title: "DeepL — AI translation", builtOn: "OpenAI", status: "live", link: "https://www.deepl.com",
+      capability: "Industry-leading translation and writing assistant across 30+ languages.", audience: "Businesses and professional translators" },
+    { title: "Mittelstand machine-manual copilot", builtOn: "Claude", status: "wip",
+      capability: "Answers shop-floor questions from decades of German machine documentation, with citations.", audience: "Factory technicians at family-owned manufacturers",
+      prompt: "How would you build a QA assistant over 40 years of scanned German machine manuals?" }
+  ],
+  "France": [
+    { title: "Le Chat by Mistral", builtOn: "OpenAI", status: "live", link: "https://chat.mistral.ai",
+      capability: "French frontier-lab assistant with web search, code and image understanding.", audience: "Consumers and developers across Europe" },
+    { title: "Atelier — haute couture pattern generator", builtOn: "Claude", status: "wip",
+      capability: "Turns sketches into graded sewing patterns and fabric estimates.", audience: "Independent fashion designers",
+      prompt: "Generate a step-by-step plan to turn a dress sketch into a graded sewing pattern." }
+  ],
+  "Japan": [
+    { title: "Sakana AI — nature-inspired models", builtOn: "OpenAI", status: "live", link: "https://sakana.ai",
+      capability: "Research lab evolving small, efficient models using nature-inspired methods.", audience: "AI researchers and enterprises" },
+    { title: "Manga pipeline assistant", builtOn: "Cursor", status: "wip",
+      capability: "Cleans, tones and letters manga pages while preserving the artist's line style.", audience: "Indie manga artists and small studios",
+      prompt: "Where can AI help a weekly manga production schedule without replacing the artist's style?" }
+  ],
+  "Brazil": [
+    { title: "Maritaca AI — Portuguese-first models", builtOn: "OpenAI", status: "live", link: "https://www.maritaca.ai",
+      capability: "Brazilian lab building Sabiá models tuned for Portuguese language and culture.", audience: "Brazilian developers and enterprises" },
+    { title: "Pix fraud-pattern explainer", builtOn: "Claude", status: "wip",
+      capability: "Explains suspicious instant-payment patterns to bank analysts in plain Portuguese.", audience: "Fraud teams at fintechs",
+      prompt: "Describe how an AI could explain a suspicious Pix transaction chain to a human analyst." }
+  ],
+  "Nigeria": [
+    { title: "Intron — clinical speech-to-text for African accents", builtOn: "OpenAI", status: "live", link: "https://www.intron.io",
+      capability: "Medical dictation tuned for African accents, used across hospitals.", audience: "Doctors and clinics across Africa" },
+    { title: "Danfo route copilot", builtOn: "Cursor", status: "wip",
+      capability: "Crowdsourced Lagos transit assistant that prices and plans informal bus routes.", audience: "Daily commuters in Lagos",
+      prompt: "Plan an AI service for informal bus networks with no fixed timetables." }
+  ],
+  "Indonesia": [
+    { title: "Kata.ai — conversational AI", builtOn: "OpenAI", status: "live", link: "https://kata.ai",
+      capability: "Bahasa-first chat and voice assistants for commerce and customer care.", audience: "Indonesian brands and telcos" },
+    { title: "Warung inventory whisperer", builtOn: "Claude", status: "wip",
+      capability: "Predicts what a corner shop should restock from a photo of its shelves.", audience: "Millions of warung owners",
+      prompt: "Design an AI that restocks a tiny corner shop from one shelf photo a day." }
+  ],
+  _default: [
+    { title: "v0 — prompt-to-UI generator", builtOn: "OpenAI", status: "live", link: "https://v0.dev",
+      capability: "Generates production React interfaces from a text prompt.", audience: "Developers prototyping fast" },
+    { title: "bolt.new — full-stack apps in the browser", builtOn: "Claude", status: "live", link: "https://bolt.new",
+      capability: "Prompts become running full-stack web apps you can edit and deploy.", audience: "Founders and tinkerers without dev setup" },
+    { title: "Local-language AI helpdesk", builtOn: "Cursor", status: "wip",
+      capability: "Answers city-service questions in the local language, escalates edge cases to humans.", audience: "Local governments and utilities",
+      prompt: "What would it take to run a city helpdesk AI in a low-resource language?" }
+  ]
+};
+
+// Idea-generation tracker: topics people across the world are using AI to ideate on.
+const IDEAS = [
+  { topic: "AI tutors for exam prep", emoji: "📚", hub: "Bengaluru", lat: 12.97, lng: 77.59,
+    targetedBy: "Students, edtech founders, coaching institutes",
+    partOf: ["New edtech startup", "Feature in existing learning apps"],
+    problem: "Quality tutoring is unaffordable and unevenly distributed; one teacher can't personalize for 80 students.",
+    prompt: "Design an AI tutor that adapts to a student who is strong in math but afraid of physics." },
+  { topic: "Bookkeeping agent for tiny businesses", emoji: "🧾", hub: "São Paulo", lat: -23.55, lng: -46.63,
+    targetedBy: "SMB owners, fintech product managers",
+    partOf: ["Fintech app feature", "Standalone SaaS"],
+    problem: "Most micro-businesses can't afford an accountant and lose money to messy books and missed taxes.",
+    prompt: "What would an AI bookkeeper need to handle a street-food vendor's finances end to end?" },
+  { topic: "Voice assistants in low-resource languages", emoji: "🗣", hub: "Nairobi", lat: -1.29, lng: 36.82,
+    targetedBy: "Telecom operators, NGOs, voice-AI startups",
+    partOf: ["Telecom services", "Public-sector hotlines", "New startup"],
+    problem: "Hundreds of millions can't use text-based AI because services don't speak their language.",
+    prompt: "How would you collect enough Swahili voice data to build a usable assistant ethically?" },
+  { topic: "Ambient scribe for doctors", emoji: "🩺", hub: "London", lat: 51.51, lng: -0.13,
+    targetedBy: "Clinicians, healthtech builders, hospital IT",
+    partOf: ["EHR integrations", "New healthtech startup"],
+    problem: "Doctors spend 2+ hours a day on notes — time stolen from patients and a leading cause of burnout.",
+    prompt: "Draft the consultation summary an AI scribe should produce from a 10-minute GP visit." },
+  { topic: "Closet-aware personal stylist", emoji: "👗", hub: "Seoul", lat: 37.57, lng: 126.98,
+    targetedBy: "Consumer-app founders, fashion retailers",
+    partOf: ["E-commerce feature", "Consumer subscription app"],
+    problem: "People wear 20% of their wardrobe; shopping apps recommend more stuff instead of better use of what you own.",
+    prompt: "Build an outfit recommender that works only from photos of clothes I already own." },
+  { topic: "Farming decisions from a phone photo", emoji: "🌾", hub: "Jakarta", lat: -6.2, lng: 106.85,
+    targetedBy: "Agritech startups, co-operatives, governments",
+    partOf: ["Agritech platforms", "Government extension services"],
+    problem: "Crop disease and bad timing destroy yields; agronomists can't visit every field.",
+    prompt: "Diagnose what's wrong with a rice paddy from one photo and a location — what do you need to know?" },
+  { topic: "Game NPCs with real memory", emoji: "🎮", hub: "Tokyo", lat: 35.68, lng: 139.65,
+    targetedBy: "Game studios, indie developers",
+    partOf: ["Game engines & middleware", "New gameplay genres"],
+    problem: "NPCs forget you exist the moment you walk away — worlds feel static and scripted.",
+    prompt: "Design an NPC innkeeper who remembers every visit and gossips about other players believably." },
+  { topic: "Personal news digest that explains why", emoji: "📰", hub: "Berlin", lat: 52.52, lng: 13.4,
+    targetedBy: "Media startups, newsletter writers",
+    partOf: ["News products", "Email/messaging features"],
+    problem: "Feeds maximize outrage, not understanding; people want less news with more context.",
+    prompt: "Summarize today's top story for someone who hasn't followed it for 6 months — fill in the backstory." },
+  { topic: "Prompt-to-3D-print toolkit", emoji: "🖨", hub: "Shenzhen", lat: 22.54, lng: 114.06,
+    targetedBy: "Makers, hardware startups, educators",
+    partOf: ["CAD tools", "Maker-space services"],
+    problem: "CAD has a brutal learning curve; most people with a broken part can't design its replacement.",
+    prompt: "Turn 'a replacement knob for my 1970s amplifier, 18mm shaft' into a printable 3D model spec." },
+  { topic: "Elder-care companion check-ins", emoji: "🫶", hub: "Osaka", lat: 34.69, lng: 135.5,
+    targetedBy: "Care providers, civic tech, telecoms",
+    partOf: ["Care-home services", "Family apps", "Public health programs"],
+    problem: "Aging societies have more elders living alone than carers can call; loneliness is a health risk.",
+    prompt: "Script a daily 5-minute AI check-in call that feels warm, spots health red flags, and knows when to alert family." },
+  { topic: "Legal-aid chatbot for renters", emoji: "⚖️", hub: "New York", lat: 40.71, lng: -74.01,
+    targetedBy: "Civic-tech groups, legal-aid orgs, city governments",
+    partOf: ["Tenant-rights orgs", "City service portals"],
+    problem: "Most tenants facing eviction never get legal advice; the law exists but is unreadable.",
+    prompt: "My landlord kept my deposit with no reason given — draft my first response letter, citing NYC law." },
+  { topic: "Carbon accounting copilot", emoji: "🌍", hub: "Stockholm", lat: 59.33, lng: 18.07,
+    targetedBy: "Climate startups, CFO teams, auditors",
+    partOf: ["ERP & finance software", "New climate SaaS"],
+    problem: "Emissions reporting is now mandatory for thousands of companies that have no idea how to measure scope 3.",
+    prompt: "Walk a 200-person furniture company through estimating scope 3 emissions from invoices alone." }
+];
