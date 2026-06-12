@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI World Pulse — Global AI Usage, Topics & Designers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">◉</div>
+      <div>
+        <h1>AI World Pulse</h1>
+        <p>How the world uses, learns &amp; designs with AI</p>
+      </div>
+    </div>
+    <div class="global-stats" id="globalStats"></div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <nav class="layer-tabs" id="layerTabs">
+        <button class="tab active" data-layer="usage">
+          <span class="tab-icon">🌡</span>
+          <span class="tab-label">AI Usage</span>
+          <span class="tab-sub">heatmap</span>
+        </button>
+        <button class="tab" data-layer="topics">
+          <span class="tab-icon">💬</span>
+          <span class="tab-label">Learning &amp; Talk</span>
+          <span class="tab-sub">by region</span>
+        </button>
+        <button class="tab" data-layer="designers">
+          <span class="tab-icon">✦</span>
+          <span class="tab-label">Top Designers</span>
+          <span class="tab-sub">people &amp; work</span>
+        </button>
+      </nav>
+
+      <div class="panel-scroll">
+        <section class="layer-description" id="layerDescription"></section>
+        <section class="legend" id="legend"></section>
+        <section class="item-list" id="itemList"></section>
+      </div>
+
+      <footer class="sidebar-footer">
+        Illustrative dataset, curated June 2026.<br/>Click any marker or list item to explore.
+      </footer>
+    </aside>
+
+    <div id="map"></div>
+
+    <aside class="detail-card hidden" id="detailCard">
+      <button class="card-close" id="cardClose" aria-label="Close">×</button>
+      <div id="cardContent"></div>
+    </aside>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
